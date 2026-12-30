@@ -88,3 +88,9 @@ The completed Excel workbook contains four worksheets:
 ## Dashboard Preview
 
 ![Indian Bike Market Dashboard](Bike-Dashboard.png.png)
+
+# Medium Blog
+
+I have shared my project experience and analysis in my Medium blog.
+
+"Read My Blog – Indian Bike Market Analysis Using Excel" (https://medium.com/@mamathadega251/indian-bike-market-analysis-using-excel-data-cleaning-pivottables-and-dashboard-d20ce1fd3df2)
