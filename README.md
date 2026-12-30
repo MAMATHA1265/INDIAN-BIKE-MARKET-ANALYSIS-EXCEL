@@ -87,4 +87,4 @@ The completed Excel workbook contains four worksheets:
 4. Dashboard
 ## Dashboard Preview
 
-![Indian Bike Market Dashboard](screenshot2026-12-30 105805.png)
+![Indian Bike Market Dashboard](Bike-Dashboard.png.png)
