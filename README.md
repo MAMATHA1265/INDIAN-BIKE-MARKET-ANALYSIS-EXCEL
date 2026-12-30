@@ -85,3 +85,6 @@ The completed Excel workbook contains four worksheets:
 2. Lookup Analysis
 3. PivotTable Analysis
 4. Dashboard
+## Dashboard Preview
+
+![Indian Bike Market Dashboard](screenshot2026-12-30 105805.png)
